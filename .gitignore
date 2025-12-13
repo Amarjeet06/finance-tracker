@@ -1,0 +1,28 @@
+# Compiled files
+*.class
+
+# Data files
+*.csv
+*.txt
+!categories.txt
+!README.md
+!LICENSE
+
+# Generated files
+data/
+reports/
+out/
+build/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temp files
+*.log
+*.tmp
